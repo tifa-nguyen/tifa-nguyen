@@ -1,4 +1,4 @@
-## Hi there 👋
+I graduated in Fall 2021 with a Bachelor of Science in Computer Science. I have experience in C++, Java, JavaScript, and C, and have worked on projects that gave me practical programming knowledge. I’m especially interested in cybersecurity and enjoy practicing penetration testing on Linux with tools like Metasploit. I also study areas such as network security, ethical hacking, and system vulnerabilities to deepen my skills.
 
 <!--
 **tifa-nguyen/tifa-nguyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
